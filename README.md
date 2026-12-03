@@ -1,3 +1,5 @@
+(Note: This plugin is untested at the moment, might have bugs or work in specific scenarios)
+
 # Listivo Currency Converter
 
 A standalone WordPress plugin for Listivo ad forms. It keeps a **CAD** price box and a **USD** price box in sync while the seller types:
