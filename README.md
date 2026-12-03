@@ -9,7 +9,7 @@ A standalone WordPress plugin for Listivo ad forms. It keeps a **CAD** price box
 - The auto-filled box becomes read-only until the source box is cleared, so both prices cannot drift apart.
 - The converted value is written into the real Listivo field and saved with the ad.
 
-No theme files are edited. Tested against Listivo / listivo-core **2.3.93** on [racecarandgear.com](https://racecarandgear.com/).
+No theme files are edited. Developed against Listivo / listivo-core **2.3.93** on [racecarandgear.com](https://racecarandgear.com/).
 
 ## Requirements
 
